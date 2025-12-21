@@ -151,11 +151,10 @@ export default function CreateOfferPage() {
               value={item.denom}
               onChange={(e) => updateItem(idx, "denom", e.target.value)}
             >
-              <option value={1000}>$1.000</option>
-              <option value={2000}>$2.000</option>
-              <option value={5000}>$5.000</option>
-              <option value={10000}>$10.000</option>
-              <option value={20000}>$20.000</option>
+              <option value={10}>$10</option>
+              <option value={50}>$50</option>
+              <option value={100}>$100</option>
+              <option value={500}>$500</option>
             </select>
 
             <input

@@ -5,7 +5,7 @@ import { apiFetch } from "../../../api/client.js";
 export default function OfferForm({ onCreated }) {
   const { token } = useAuth();
 
-  const [items, setItems] = useState([{ denom: 1000, quantity: 1 }]);
+  const [items, setItems] = useState([{ denom: 10, quantity: 1 }]);
   const [location, setLocation] = useState({
     address: "",
     comuna: "",
